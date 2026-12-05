@@ -1,0 +1,61 @@
+{
+  "fin": {
+    "prefix": "fin",
+    "body": [
+      "for(ll i = 0; i < n; i++){",
+      "    $1",
+      "}"
+    ],
+    "description": "Most commonly used for loop"
+  },
+
+  "vvv": {
+    "prefix": "vvv",
+    "body": [
+      "ll n;",
+      "cin >> n;",
+      "vll a(n);",
+      "for(ll &ele : a) cin >> ele;"
+    ],
+    "description": "Vector input"
+  },
+
+  "graph": {
+    "prefix": "graph",
+    "body": [
+      "ll n, m;",
+      "cin >> n >> m;",
+      "",
+      "vvll adj(n + 1);",
+      "",
+      "for(int i = 0; i < m; i++){",
+      "    ll u, v;",
+      "    cin >> u >> v;",
+      "",
+      "    adj[u].push_back(v);",
+      "    adj[v].push_back(u);",
+      "}",
+      "",
+      "$1"
+    ],
+    "description": "Graph input"
+  },
+
+  "yes": {
+    "prefix": "yes",
+    "body": [
+      "cout << \"YES\\n\";",
+      "$1"
+    ],
+    "description": "Print YES"
+  },
+
+  "no": {
+    "prefix": "no",
+    "body": [
+      "cout << \"NO\\n\";",
+      "$1"
+    ],
+    "description": "Print NO"
+  }
+}

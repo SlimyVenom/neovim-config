@@ -1,0 +1,12 @@
+# Neovim temporary files
+*.swp
+*.swo
+*.sw?
+*~
+*.un~
+
+# Generated files
+.tags
+
+# Local development configuration
+.neoconf.json

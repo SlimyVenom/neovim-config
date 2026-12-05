@@ -1,0 +1,39 @@
+{
+  "name": "nilay-snippets",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "c",
+        "path": "./c.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp/data_structures.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp/graph.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp/math.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp/misc.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp/pbds.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp/templates.json"
+      },
+      {
+        "language": "cpp",
+        "path": "./cpp/trees.json"
+      }
+    ]
+  }
+}
