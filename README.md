@@ -3,6 +3,9 @@
 My personal Neovim configuration, built on top of [LazyVim](https://www.lazyvim.org/).
 
 This repository contains my editor configuration, plugin customizations, keymaps, options, and personal C/C++ snippets.
+# Neovim Snippets
+
+My personal C/C++ snippets for Neovim.
 
 ## Structure
 
@@ -66,3 +69,17 @@ git pull
 - `lazy-lock.json` tracks plugin versions.
 - `snippets/` contains personal C and C++ snippets.
 - `stylua.toml` defines Lua formatting preferences.
+=======
+snippets/
+├── c.lua
+├── cpp.lua
+└── cpp/
+    ├── data_structures.lua
+    ├── graph.lua
+    ├── math.lua
+    ├── misc.lua
+    ├── pbds.lua
+    ├── templates.lua
+    └── trees.lua
+
+
